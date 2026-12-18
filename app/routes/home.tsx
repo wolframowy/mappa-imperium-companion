@@ -7,6 +7,7 @@ import Sidenote from "~/components/sidenote";
 import logoLight from "~/assets/logo/logo_light.svg";
 import logoDark from "~/assets/logo/logo_dark.svg";
 import ExternalIcon from "~/assets/icons/externalIcon";
+import ytIcon from "app/assets/icons/yt_icon_red_digital.png";
 
 export default function Home() {
   const navigate = useNavigate();
@@ -43,7 +44,24 @@ export default function Home() {
             <b>Gameplay Time</b>: 1.5-3 hours
           </p>
           <p>
-            <b>Total Players</b>: 1 or more
+            <b>Players</b>: 1 or more
+          </p>
+          <p>
+            <b>Watch</b>:{" "}
+            <a
+              href="https://www.youtube.com/watch?v=Gdv9FZsW7Hg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1"
+            >
+              Let Your Players Build the World - how I run homebrew campaigns
+              with it
+              <img
+                src={ytIcon}
+                alt="Let Your Players Build the World - how I run homebrew campaigns with it"
+                className="inline-flex items-center gap-1 size-6"
+              ></img>
+            </a>
           </p>
         </div>
         {/*Inspiration*/}
